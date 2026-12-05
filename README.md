@@ -53,3 +53,4 @@ Google Earth Engine (Python API), Sentinel-1, Google Colab, pandas, matplotlib
 
 ## Author
 Dominic Larkin, Geography, California State University, Chico
+Built with guidance from an AI assistant (Claude); I ran the analysis, checked results and wrote the interpretation.
